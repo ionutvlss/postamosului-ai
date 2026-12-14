@@ -267,7 +267,8 @@
       "title": "Video de la Moș pentru doi copii",
       "caption": "🎅 Videoclip personalizat de la Moș Crăciun, cu numele copilului tău.\nDe la 39 lei · gata în sub o oră · fără cont\n\nFrații primesc mesajul împreună.\n\nAdăugați al doilea copil la comandă (+15 lei), iar Moș Crăciun vorbește cu amândoi, pe nume.\n\nComandă în 3 minute 👇",
       "kicker": "Pentru frați",
-      "end_title": "Împreună,|*pe nume.*"
+      "end_title": "Împreună,|*pe nume.*",
+      "used": "2026-12-15"
     },
     {
       "id": "nu-mai-crede",
@@ -467,7 +468,8 @@
       "title": "Video de la Moș, livrat de Crăciun la 8:00",
       "caption": "🎅 Videoclip personalizat de la Moș Crăciun, cu numele copilului tău.\nDe la 39 lei · gata în sub o oră · fără cont\n\nComandați azi, iar videoclipul ajunge pe 25 decembrie, la ora 8:00.\n\nPotrivit pentru cadourile de la nași și bunici.\n\nComandă în 3 minute 👇",
       "kicker": "25 decembrie, 8:00",
-      "end_title": "Livrat|*la 8:00.*"
+      "end_title": "Livrat|*la 8:00.*",
+      "used": "2026-12-15"
     },
     {
       "id": "povestea-lui",
@@ -617,6 +619,20 @@
       "kind": "clip",
       "script": "fara-poze",
       "style": "editorial",
+      "note": "rulare GitHub, slot 19:30"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "clip",
+      "script": "dimineata-craciun",
+      "style": "editorial",
+      "note": "rulare GitHub, slot 12:30"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "clip",
+      "script": "doi-copii",
+      "style": "serif",
       "note": "rulare GitHub, slot 19:30"
     }
   ]
