@@ -292,7 +292,8 @@
       "title": "Începe să nu mai creadă? Moșul îi vorbește pe nume",
       "caption": "🎅 Videoclip personalizat de la Moș Crăciun, cu numele copilului tău.\nDe la 39 lei · gata în sub o oră · fără cont\n\nPrietenul cel mai bun, primul dinte căzut, dorința secretă.\n\nDetaliile pe care doar voi le știți devin magie atunci când le spune Moș Crăciun.\n\nComandă în 3 minute 👇",
       "kicker": "Încă un an de magie",
-      "end_title": "Încă un Crăciun|*în care crede.*"
+      "end_title": "Încă un Crăciun|*în care crede.*",
+      "used": "2026-12-16"
     },
     {
       "id": "pret-mic",
@@ -443,7 +444,8 @@
       "title": "Video personalizat de la Polul Nord",
       "caption": "🎅 Videoclip personalizat de la Moș Crăciun, cu numele copilului tău.\nDe la 39 lei · gata în sub o oră · fără cont\n\nOricât de aglomerat ar fi la Polul Nord, mesajul pentru copilul vostru este doar al lui.\n\nComandă în 3 minute 👇",
       "kicker": "De la Polul Nord",
-      "end_title": "Doar pentru|*copilul tău.*"
+      "end_title": "Doar pentru|*copilul tău.*",
+      "used": "2026-12-16"
     },
     {
       "id": "dimineata-craciun",
@@ -634,6 +636,28 @@
       "script": "doi-copii",
       "style": "serif",
       "note": "rulare GitHub, slot 19:30"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "clip",
+      "script": "nu-mai-crede",
+      "style": "editorial",
+      "note": "rulare GitHub, slot 12:30"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "clip",
+      "script": "polul-nord-ocupat",
+      "style": "serif",
+      "note": "rulare GitHub, slot 19:30"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "poster",
+      "template": "invitation",
+      "scene": "scene/ghete-nicolae.png",
+      "title": "Surprinde-ți copilul de Crăciun|*cu un videoclip personalizat*",
+      "note": "rulare GitHub"
     }
   ]
 }
