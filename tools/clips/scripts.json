@@ -368,7 +368,8 @@
       "title": "Trucul de Ajun: video de la Moș, pe TV",
       "caption": "🎅 Videoclip personalizat de la Moș Crăciun, cu numele copilului tău.\nDe la 39 lei · gata în sub o oră · fără cont\n\nPuneți videoclipul pe televizor chiar înainte de cadouri.\n\nȘi nu uitați să filmați reacția.\n\nComandă în 3 minute 👇",
       "kicker": "Seara de Ajun",
-      "end_title": "O seară|*de neuitat.*"
+      "end_title": "O seară|*de neuitat.*",
+      "used": "2026-12-17"
     },
     {
       "id": "fara-poze",
@@ -496,7 +497,8 @@
       "title": "Moșul îi povestește anul într-un video, pe nume",
       "caption": "🎅 Videoclip personalizat de la Moș Crăciun, cu numele copilului tău.\nDe la 39 lei · gata în sub o oră · fără cont\n\nPachetul de 90 de secunde este povestea completă a anului lui, spusă de Moș Crăciun: realizările, prietenii, familia și dorința de Crăciun.\n\nComandă în 3 minute 👇",
       "kicker": "Povestea anului",
-      "end_title": "Povestea lui,|*spusă de Moș.*"
+      "end_title": "Povestea lui,|*spusă de Moș.*",
+      "used": "2026-12-17"
     },
     {
       "id": "test-asculta-vocea",
@@ -658,6 +660,20 @@
       "scene": "scene/ghete-nicolae.png",
       "title": "Surprinde-ți copilul de Crăciun|*cu un videoclip personalizat*",
       "note": "rulare GitHub"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "clip",
+      "script": "povestea-lui",
+      "style": "serif",
+      "note": "rulare GitHub, slot 12:30"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "clip",
+      "script": "seara-de-ajun",
+      "style": "editorial",
+      "note": "rulare GitHub, slot 19:30"
     }
   ]
 }
